@@ -1,10 +1,5 @@
-<p align="center">
-  <img src="docs/images/logo.png" alt="Ultimate Spider-Man" width="420">
-</p>
+<img width="960" height="416" alt="launcher_logo" src="https://github.com/user-attachments/assets/2e726bd7-6fd6-4cd3-b688-9150824e78d6" />
 
-<h1 align="center">Ultimate Spider-Man for Android</h1>
-
-<p align="center">
   A native arm64 Android port of <b>Ultimate Spider-Man (PC, 2005)</b>, built by statically recompiling the original game code.<br>
   <sub>Bring your own game files. Nothing of the game is included in this repository.</sub>
 </p>
@@ -25,7 +20,7 @@
 
 The game's own code (`USM.exe`) is translated instruction by instruction into portable C, then compiled for Android together with a runtime that emulates what the game expects from Windows: Direct3D 9 (translated to OpenGL ES 3.0), DirectInput, DirectSound (AAudio) and the Win32 APIs. There is no emulator and no x86 translation at run time.
 
-This port shares its recompiler and game-side code with the [Nintendo Switch port](README-SWITCH.md); the Android layer replaces the Switch-specific parts (libnx, Horizon memory, EGL/GL 4.3, audout, Joy-Con input).
+This port shares its recompiler and game-side code with the [Nintendo Switch port](https://github.com/the-deshpande/usm_switch); the Android layer replaces the Switch-specific parts (libnx, Horizon memory, EGL/GL 4.3, audout, Joy-Con input).
 
 ## Features
 
@@ -124,7 +119,7 @@ To debug: `adb logcat -s USM`.
 The source code of this project is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for the full text.
 
 ```
-Copyright (C) 2026 <your name>
+Copyright (C) 2026 Akari Suzuya
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -145,5 +140,5 @@ This is an unofficial fan project, not affiliated with or endorsed by Activision
 
 ## Credits
 
-- Based on the statically recompiled Nintendo Switch port of Ultimate Spider-Man (see [README-SWITCH.md](README-SWITCH.md)).
+- Based on the statically recompiled Nintendo Switch port of Ultimate Spider-Man (see [Switch Port](https://github.com/the-deshpande/usm_switch)).
 - Original game by Treyarch.
