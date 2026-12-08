@@ -90,7 +90,7 @@ Touch controls offer the same actions on screen. Pick the style in the launcher 
 
 ## Building
 
-Full details are in [ANDROID.md](ANDROID.md). In short:
+In short:
 
 ```bash
 # 1. recompile your USM.exe to C (writes ~230 MB into src/recomp/gen, git-ignored)
