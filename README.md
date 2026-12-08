@@ -4,9 +4,7 @@
   <sub>Bring your own game files. Nothing of the game is included in this repository.</sub>
 </p>
 
-<p align="center">
-  <img src="docs/images/banner.jpg" alt="Spider-Man and Venom" width="720">
-</p>
+<img width="960" height="544" alt="banner" src="https://github.com/user-attachments/assets/dc983359-e067-4a3c-bbe0-2e6b6259427d" />
 
 <p align="center">
   <img alt="License: GPL v3" src="https://img.shields.io/badge/license-GPLv3-blue.svg">
