@@ -48,7 +48,7 @@ See [Source Codes](https://github.com/suzuya-akari/Ultimate-Spider-Man/blob/main
 You also need **your own legal copy** of *Ultimate Spider-Man* (PC, 2005): `USM.exe` (SHA-256 `5d554ef69e8066eed9e327a4fe331992124aee6de16af54bd7ac5c5dcb0488b8`) and the `Data/` folder.
 
 <img width="1406" height="1406" alt="7a2a59e1-d3ae-4785-8014-ce82a50c719a" src="https://github.com/user-attachments/assets/0ae8d3c4-e040-4b1f-b331-aeca40bb917e" />
-
+*Make sure it has a No-CD Patch*
 
 > [!NOTE]
 > The game logic runs on a single thread, so **CPU speed matters more than GPU speed**. Lowering the resolution helps less than you might expect on mid-range chips; lowering view distance and traffic/pedestrian density helps more.
