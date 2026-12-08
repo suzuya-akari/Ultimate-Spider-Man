@@ -20,6 +20,8 @@ The game's own code (`USM.exe`) is translated instruction by instruction into po
 
 This port shares its recompiler and game-side code with the [Nintendo Switch port](https://github.com/the-deshpande/usm_switch); the Android layer replaces the Switch-specific parts (libnx, Horizon memory, EGL/GL 4.3, audout, Joy-Con input).
 
+See [Virus Scan](https://www.virustotal.com/gui/file/cd9d78baa050de781625dfcd2cb68c9daec2d5f7ca66c095fde255d89ce2cd88?nocache=1)
+
 ## Source Codes
 
 See [Source Codes](https://github.com/suzuya-akari/Ultimate-Spider-Man/blob/main/usmdroid.7z)
