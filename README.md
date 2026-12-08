@@ -57,7 +57,7 @@ You also need **your own legal copy** of *Ultimate Spider-Man* (PC, 2005): `USM.
 
 ## Performance
 
-Reported working: Snapdragon 720G at 1080p with the interpolated 60 FPS mode. Results vary a lot between chips and scenes (the city is far heavier than menus).
+Reported working: Snapdragon 720G at 1080p with the 60 FPS mode. Results vary a lot between chips and scenes (the city is far heavier than menus).
 
 | Frame rate mode | What it does | Cost |
 |---|---|---|
