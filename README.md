@@ -121,6 +121,10 @@ To debug: `adb logcat -s USM`.
 - Not implemented: shader binary cache, rumble, mouse pointer lock, the Switch clock/overclock menu (the entries remain but do nothing).
 - Gameplay speed and feel at 60 native depend on how well the game's timing code copes with a 60 Hz step.
 
+## Bugs?
+
+See [Troubleshooter](https://github.com/suzuya-akari/Ultimate-Spider-Man/blob/main/Troubleshooting.md)
+
 ## License
 
 The source code of this project is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for the full text.
