@@ -1,4 +1,4 @@
-<img width="1905" height="825" alt="file_000000006bd48207b650d01676a91f4e" src="https://github.com/user-attachments/assets/3e0070f5-d76f-4ccd-b62e-3cb41cf7a1d9" />
+<img width="2159" height="728" alt="file_0000000041ec820787fabf7f3c65455a" src="https://github.com/user-attachments/assets/89523acf-5f97-4184-81c3-593f2a6baf83" />
 
   <sub>*Luckystar is the game's project name.*</sub>
 </p>
