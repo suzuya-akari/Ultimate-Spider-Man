@@ -1,4 +1,5 @@
-<img width="960" height="416" alt="launcher_logo" src="https://github.com/user-attachments/assets/2e726bd7-6fd6-4cd3-b688-9150824e78d6" />
+<img width="1905" height="825" alt="file_000000006bd48207b650d01676a91f4e" src="https://github.com/user-attachments/assets/3e0070f5-d76f-4ccd-b62e-3cb41cf7a1d9" />
+*Luckystar is a placeholder name for the Private Repository that i build the game.*
 
   A native arm64 Android port of <b>Ultimate Spider-Man (PC, 2005)</b>, built by statically recompiling the original game code.<br>
   <sub>Bring your own game files. Nothing of the game is included in this repository.</sub>
