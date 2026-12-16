@@ -1,0 +1,22 @@
+# Byte patches applied to the USM.exe image the recompiler reads (usm_image.py), so the generated C carries them.
+# address  old bytes  new bytes   # what. The old bytes are checked: another exe revision stops the run instead of
+# being patched at the wrong place. USM_NO_EXE_PATCH=1 builds without them.
+#
+# Far object distance (FusionFix GRAPHICS.DrawDistance), now a runtime setting: <save>/drawdist.txt, 1 original (167 m),
+# 2 FusionFix (x2), 3 balanced (x1.5); src/android/android_platform.c scales the values it reads, see its drawdist block.
+# The game draws the city no farther than min(0x921e2c, 167): at "Max" 0x921e2c is 10000, so 167 m wins, and buildings,
+# tunnels and props past it are not built (the pop-in). Both places that clamp (53cefc, 53d377) compare the setting with the
+# constant at 0x88a430 and, when the setting is larger, use an immediate 167.0f. That immediate cannot change at run time,
+# so each site is rewritten to take the clamp value from 0x88a430 itself, in the same bytes:
+#   fst [esp+N]            (the setting, replaces mov eax,[0x921e2c] + mov [esp+N],eax: 9 bytes -> 4)
+#   fcomp [0x88a430]       (unchanged)
+#   mov eax,[0x88a430]     (the clamp value, replaces mov [esp+M],167.0f)
+#   mov [esp+M],eax
+#   nop x4                 (padding: the sequence is shorter than what it replaces)
+# eax is overwritten by the fnstsw / lea that follow, so it holds nothing across the change. No block starts inside either range.
+# Rebuild src/recomp/gen after changing this file.
+#
+# site 1, 53cef7..53cf0d (23 bytes): setting -> [esp+1c], clamp value -> [esp+14]
+0053cef7  a12c1e9200d81d30a488008944241cc744241400002743  d954241cd81d30a48800a130a488008944241490909090   # 53cef7 fst [esp+1c]; fcomp [88a430]; mov eax,[88a430]; mov [esp+14],eax; 4 nops
+# site 2, 53d368..53d384 (29 bytes): setting -> [esp+14], clamp value -> [esp+10]
+0053d368  a12c1e9200d9052c1e920089442414d81d30a48800c744241000002743  d9052c1e9200d9542414d81d30a48800a130a488008944241090909090   # 53d368 fld [921e2c]; fst [esp+14]; fcomp [88a430]; mov eax,[88a430]; mov [esp+10],eax; 4 nops

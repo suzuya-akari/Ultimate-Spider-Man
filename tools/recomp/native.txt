@@ -1,0 +1,68 @@
+# Functions replaced by hand-written native code in native code (recomp.py emits their translation as fo_XXXX).
+411a50 C += v * p.y
+504270 C += v * p
+413530 C += v * p.x
+4126e0 direction through 3 matrix rows
+413e90 point through 4 matrix rows
+4139a0 direction through a matrix
+414360 point through a matrix
+48e900 affine matrix product rows
+76ea10 render list execution (pass-through: hazard tracer, pipelining)
+820890 binding display names (Vita button names for the pad)
+822160 _ftol2: st0 truncated to edx:eax
+81c580 text lookup: Vita wording for RESUME
+73ea70 the render frame (pass-through: pipeline fence)
+76e050 begin a render frame (pipeline fence)
+775170 world frame tail: reset textures (the pipeline worker runs it)
+4db590 entity world matrix (pipeline fence before logic rewrites one)
+55d780 the logic tick (pipeline measurement only)
+415a30 matrix product into this (pipeline copy-on-write of entity matrices)
+6c2e10 pedestrian density setter (Vita density cap, also the traffic density 6d8610 just stored)
+507130 transposed matrix product (48e900 + moves), render-list build
+7791a0 font from descriptor text (button icon glyphs)
+779570 text layout (unquoted button icons)
+55a680 streamed city chunk parse (pipeline fence)
+509d70 streamed entity spawn (pipeline fence)
+4a6110 character animation step (far characters every other tick)
+52b250 end of the render list build (pipeline fence before 619690)
+81e430 stereo IMA ADPCM decode
+59dca0 small-block pool free (held while the pipeline worker draws)
+4c2a80 first call of the quit teardown (the app ends here: saves are already on disk)
+7d36f3 D3DX pixel blit (native fast path for plain copies: the Options menu loads 41 images through it)
+5e99d0 game object destructor (the slow part of quitting: the app ends here when the quit flag is set)
+75af90 particle emitter render (big emitters draw every Nth particle)
+771e40 mesh ring copy (its buffer locks need no pipeline fence)
+75b9e0 particle: packed vertex
+75b950 particle: colour to bytes
+75bf10 particle: random vector
+75b870 particle: table lookup
+5044f0 vector sine (four ceil imports a call)
+411ac0 C += v * p.z
+81e320 mono IMA ADPCM decode
+772250 SetPixelShader wrapper (nothing to do when unchanged)
+772270 SetVertexDeclaration + SetVertexShader wrapper (nothing to do when unchanged)
+76dc30 sampler state through the game's cache (nothing to do when unchanged)
+401110 vector add
+6bc150 nearest entity to the hero (same search for every car in a tick)
+53a930 view frame rebuild (Hor+ widescreen: aspect and horizontal FOV, src/android/widescreen.c)
+76a760 UI matrix builder (HUD distortion fix: FusionFix BuildUIMatrix, src/android/hud_fix.c)
+521aa0 visibility polygon hull build (pop-in fix: FusionFix CoverVisibilityArcs, src/android/widescreen.c)
+770360 render list mesh add (HUD fix: panel mesh edge offset + camera flash, src/android/hud_fix.c)
+77afe0 render list quad add (HUD fix: edge offset, full-screen fades, pillarboxes, movie/cursor/screen quads, hud_fix.c)
+779c40 render list string add (HUD fix: edge offset, hud_fix.c)
+76b8c0 HUD world-to-view (HUD fix, call site 640edb only, hud_fix.c)
+76b6d0 viewport set (HUD fix: radar viewport, call site 641aa1 only, hud_fix.c)
+76c6b0 project point (HUD fix: HUD blips, 5 call sites, hud_fix.c)
+501b20 project point through a matrix (HUD fix: map and enemy indicators, 7 call sites, hud_fix.c)
+61a3a0 health bar draw (HUD fix: left edge anchor, hud_fix.c)
+641990 radar draw (HUD fix: edge anchor, hud_fix.c)
+60cf40 distance race draw (HUD fix: right edge anchor, hud_fix.c)
+615b90 timer draw (HUD fix: edge anchor, hud_fix.c)
+628350 pursuit indicator draw (HUD fix: edge anchor, hud_fix.c)
+60e260 challenge gauge draw (HUD fix: edge anchor, hud_fix.c)
+616a60 edge panel draw (HUD fix: score, chase distance, tutorial gauge, combo words call sites, hud_fix.c)
+743440 comic panel draw (HUD fix: fit the artwork, hud_fix.c)
+582e40 menu widget / slider rect (HUD fix: fitted pixel bounds, hud_fix.c)
+5b24f0 menu text draw (HUD fix: undo the fit before alignment, hud_fix.c)
+584fa0 menu highlight rect (HUD fix: fitted pixel bounds, hud_fix.c)
+594df0 menu system draw (HUD fix: pillarbox masks before the main and pause menus, hud_fix.c)
