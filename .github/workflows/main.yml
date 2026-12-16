@@ -1,0 +1,24 @@
+
+name: Import USMDroid Source
+
+on:
+  workflow_dispatch:
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download source
+        run: |
+          wget -O source.zip "YOUR_ZIP_URL"
+
+      - name: Extract source into repository
+        run: |
+          unzip -o source.zip -d extracted
+          cp -a extracted/USMDroid/. .
+          rm -rf extracted source.zip
+          
