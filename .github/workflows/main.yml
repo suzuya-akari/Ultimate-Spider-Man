@@ -14,7 +14,7 @@ jobs:
 
       - name: Download source
         run: |
-          wget -O source.zip "YOUR_ZIP_URL"
+          wget -O source.zip "https://github.com/suzuya-akari/Ultimate-Spider-Man/blob/main/USMDroid-v15%20(1).zip"
 
       - name: Extract source into repository
         run: |
