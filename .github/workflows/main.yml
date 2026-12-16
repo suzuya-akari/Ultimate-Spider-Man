@@ -1,8 +1,12 @@
 
+
 name: Import USMDroid Source
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   extract:
@@ -18,10 +22,24 @@ jobs:
             "https://raw.githubusercontent.com/suzuya-akari/Ultimate-Spider-Man/main/USMDroid-v15%20(1).zip" \
             -o source.zip
 
-      - name: Extract source into repository
+      - name: Extract source
         run: |
           mkdir extracted
           unzip -o source.zip -d extracted
           cp -a extracted/USMDroid/. .
           rm -rf extracted source.zip
-          
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Import USMDroid v15 source"
+          git push origin HEAD:${GITHUB_REF_NAME}
