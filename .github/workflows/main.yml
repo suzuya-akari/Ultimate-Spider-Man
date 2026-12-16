@@ -12,12 +12,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download source
+      - name: Download USMDroid v15
         run: |
-          wget -O source.zip "https://github.com/suzuya-akari/Ultimate-Spider-Man/blob/main/USMDroid-v15%20(1).zip"
+          curl -fL \
+            "https://raw.githubusercontent.com/suzuya-akari/Ultimate-Spider-Man/main/USMDroid-v15%20(1).zip" \
+            -o source.zip
 
       - name: Extract source into repository
         run: |
+          mkdir extracted
           unzip -o source.zip -d extracted
           cp -a extracted/USMDroid/. .
           rm -rf extracted source.zip
